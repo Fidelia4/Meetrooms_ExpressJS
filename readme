@@ -1,0 +1,25 @@
+-------------------------------------------------------
+DEPENDENCIES
+-------------------------------------------------------
+
+-  1. POSTGRESQL
+  >> npm install pg
+
+-  2. COOKIES-PARSER
+  >> npm install cookie-parser
+
+-  3. DOTENV
+  >> npm install dotenv
+
+-  4. JWT
+  >> npm install jsonwebtoken
+
+-  5. BCRYPT
+  >> npm install bcrypt
+  ou
+  >> npm install bcryptjs
+
+
+-  6. BCRYPT
+  >> npm install nodemailer
+
